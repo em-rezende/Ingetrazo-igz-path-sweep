@@ -1,0 +1,28 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="5.4186mm" height="5.4186mm" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 541.86 541.86"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str2 {stroke:#373435;stroke-width:15;stroke-miterlimit:22.9256}
+    .str1 {stroke:#373435;stroke-width:15;stroke-miterlimit:2.61313}
+    .str0 {stroke:#373435;stroke-width:15;stroke-miterlimit:22.9256}
+    .str3 {stroke:#3E4095;stroke-width:30;stroke-linecap:round;stroke-miterlimit:22.9256}
+    .fil2 {fill:none}
+    .fil0 {fill:#FEFEFE}
+    .fil1 {fill:#A9ABAE}
+   ]]>
+  </style>
+ </defs>
+ <g id="Camada_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g>
+   <path class="fil0 str0" d="M139.23 402.63c72.73,72.74 161.18,102.22 197.55,65.85l131.7 -131.69c0,0 0,0 0,0 36.37,-36.37 6.88,-124.82 -65.86,-197.56 -72.73,-72.74 -161.18,-102.22 -197.55,-65.85l-131.69 131.7c-36.37,36.37 -6.89,124.82 65.85,197.55z"/>
+   <circle class="fil1 str1" transform="matrix(-0.324042 -0.324042 -0.162018 0.162018 336.77 205.09)" r="270.93"/>
+   <path class="fil2 str2" d="M468.47 336.79c-36.36,36.37 -124.81,6.88 -197.55,-65.85 -72.73,-72.74 -102.22,-161.19 -65.85,-197.55"/>
+  </g>
+  <path class="fil2 str3" d="M508 33.86l-197.49 197.49m-190.4 190.41l-86.25 86.24m474.13 -412.57l0.01 -61.57 -61.58 0m-350.97 474.14l-61.59 0 0 -61.58"/>
+ </g>
+</svg>

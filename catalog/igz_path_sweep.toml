@@ -1,0 +1,24 @@
+id = "igz_path_sweep"
+version = "1.0.0"
+author = "Ezequiel M. Rezende"
+author_url = "https://github.com/em-rezende"
+
+license = "GPL-3.0-or-later"
+repository = "https://github.com/em-rezende/Ingetrazo-igz-path-sweep"
+
+download = "https://github.com/em-rezende/Ingetrazo-igz-path-sweep/releases/download/v1.0.0/igz_path_sweep-v1.0.0.zip"
+sha256 = "783c3fd922440cd7976eb96975131c1e9d98f2c8641dd7f3deee254f44f0bb3f"
+
+ingetrazo = "0.6.4.2"
+tags = ["architecture", "drawing"]
+screenshot = "igz_path_sweep.png"
+
+[name]
+en = "Path Sweep — pipes and ducts along edges"
+es = "Barrido por camino — tubos y conductos"
+pt = "Varredura por caminho — tubos e dutos"
+
+[summary]
+en = "Sweeps constant or tapered circular pipes and polygonal ducts along chains of connected edges: start/end diameters, inner wall, mitered bends, optional group and layer."
+es = "Barre tubos circulares y conductos poligonales, constantes o cónicos, a lo largo de cadenas de aristas conectadas: diámetros de inicio y fin, pared interior, quiebres en inglete, grupo y capa opcionales."
+pt = "Varre tubos circulares e dutos poligonais, constantes ou cônicos, ao longo de cadeias de arestas conectadas: diâmetros de início e fim, parede interna, cantos em meia-esquadria, grupo e camada opcionais."
